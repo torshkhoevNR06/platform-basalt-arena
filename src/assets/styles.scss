@@ -1,0 +1,65 @@
+@use 'normalize';
+
+body {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  background:
+    radial-gradient(120% 45% at 50% 0%, #1a2e32d9 0%, #101f2200),
+    radial-gradient(45% 120% at 0% 50%, #1a2e32b3 0%, #101f2200 60%),
+    #101F22;
+  font-family: "Unbounded", sans-serif;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  background: rgba(26, 46, 50, 0.25);
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 35px;
+}
+
+body::after {
+  top: 0;
+  left: 0;
+  width: 35px;
+  height: 100%;
+}
+
+@media (max-width: 985px) {
+  body::before {
+    height: 28px;
+  }
+
+  body::after {
+    width: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  body::before {
+    height: 20px;
+  }
+
+  body::after {
+    width: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body::before {
+    height: 14px;
+  }
+
+  body::after {
+    width: 14px;
+  }
+}

@@ -1,12 +1,15 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Authorization } from '../pages/authorization/authorization';
+import { Profile } from '../pages/profile/profile';
+import { HallOfFame } from '../pages/hall-of-fame/hall-of-fame';
+import { ActiveSprint } from '../pages/active-sprint/active-sprint';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Authorization, Profile, HallOfFame, ActiveSprint],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('1_platform-basult-arena');
+
 }
